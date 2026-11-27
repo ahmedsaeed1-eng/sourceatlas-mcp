@@ -34,3 +34,8 @@ class CoreTests(unittest.TestCase):
             organize([A]*101)
         with self.assertRaises(ValueError):
             normalize_record({"title":"X","url":"https://doi.org/10.1234/x","doi":"10.1234/y"})
+
+    def test_query_encoding_not_lossy(self):
+        self.assertEqual(normalize_url("https://example.org/x?q=%C3%A9"), "https://example.org/x?q=%C3%A9")
+        with self.assertRaises(ValueError):
+            normalize_url("https://example.org/x?q=%FF")
