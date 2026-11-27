@@ -44,7 +44,7 @@ def normalize_url(value: str) -> str:
         port = p.port
         if port not in (None, 80 if p.scheme.lower() == "http" else 443):
             raise ValueError("Nonstandard ports are not supported")
-        query = urlencode([(k,v) for k,v in parse_qsl(p.query, keep_blank_values=True, max_num_fields=100) if not k.casefold().startswith("utm_") and k.casefold() not in TRACKING])
+        query = urlencode([(k,v) for k,v in parse_qsl(p.query, keep_blank_values=True, max_num_fields=100, errors="strict") if not k.casefold().startswith("utm_") and k.casefold() not in TRACKING])
         return urlunsplit((p.scheme.lower(),host,p.path or "/",query,""))
     except (UnicodeError, ValueError) as e:
         raise ValueError(str(e)) from None
