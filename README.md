@@ -14,7 +14,7 @@ A local research companion for organizing the references already in your hands.
 | Scope | Caller-provided public-source metadata |
 | Verification | Formatting and metadata only |
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-8a5a32?style=flat)](LICENSE) [![Runtime: offline](https://img.shields.io/badge/Runtime-offline-377466?style=flat)](#provenance-and-boundaries)
+[![License: MIT](https://img.shields.io/badge/License-MIT-8a5a32?style=flat)](LICENSE) [![Runtime: offline](https://img.shields.io/badge/Runtime-offline-377466?style=flat)](#provenance-and-boundaries) [![Repository stars](https://img.shields.io/github/stars/ahmedsaeed1-eng/sourceatlas-mcp?style=flat&color=b07a43)](https://github.com/ahmedsaeed1-eng/sourceatlas-mcp/stargazers)
 
 ---
 
