@@ -1,14 +1,20 @@
-<p align="center"><img src="assets/logo.svg" width="112" height="112" alt="SourceAtlas logo"></p>
-<h1 align="center">SourceAtlas MCP</h1>
-<p align="center"><strong>From scattered citations to a structured evidence inventory.</strong></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/version-0.1.0-0a937e" alt="Version 0.1.0">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776ab" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/MCP-stdio-6744c3" alt="MCP stdio">
-  <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
-  <img src="https://img.shields.io/badge/runtime-offline-218354" alt="Offline runtime">
-</p>
-<p align="center"><a href="#quick-start">Quick start</a> · <a href="#tools">Tools</a> · <a href="#example">Example</a> · <a href="#boundaries">Boundaries</a></p>
+<img align="right" src="assets/logo.svg" width="190" alt="SourceAtlas catalog mark">
+
+# SourceAtlas MCP
+
+### The evidence desk
+
+A local research companion for organizing the references already in your hands.
+
+| Catalog entry | Details |
+| :--- | :--- |
+| Edition | 0.1.0 |
+| Interface | MCP over stdio |
+| Storage | In-memory; no persistent dossier |
+| Scope | Caller-provided public-source metadata |
+| Verification | Formatting and metadata only |
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-8a5a32?style=flat)](LICENSE) [![Runtime: offline](https://img.shields.io/badge/Runtime-offline-377466?style=flat)](#provenance-and-boundaries)
 
 ---
 
@@ -17,7 +23,7 @@ notes. It validates identifier syntax, detects duplicates and conflicting metada
 flags age and missing fields, and drafts citations and evidence tables. No web
 retrieval, browser connection, authentication, or source verification is performed.
 
-## Quick start
+## Open your workspace
 
 Use Python 3.10 or newer in a virtual environment. Dependency installation requires
 package access; the server itself processes metadata locally.
@@ -52,7 +58,7 @@ example to your client's format:
 On Windows, use the virtual environment's `.venv\Scripts\python.exe` path and
 escape backslashes in JSON.
 
-## Tools
+## Evidence desk · catalog tools
 
 | Tool | Input | Output |
 | --- | --- | --- |
@@ -67,7 +73,7 @@ Optional fields: `publisher`, `published` (YYYY-MM-DD), `kind` (primary,
 secondary, tertiary, unknown), `claim`, and `summary`.
 Unknown fields are rejected. Strings are bounded and control characters rejected.
 
-## Example
+## Reference card · example
 
 Pass an array of record objects to `group_sources`:
 
@@ -98,7 +104,7 @@ The reference-date check classifies records as recent, stale, missing, future or
 conflicting. The threshold is inclusive; the default is 365 days. It does not
 estimate credibility or validate a publisher's reputation.
 
-## Boundaries
+## Provenance and boundaries
 
 - No HTTP requests, browser automation, account access, cookies or source downloads.
 - URL normalization is only for grouping identity. It lowercases scheme/host,
@@ -111,7 +117,7 @@ estimate credibility or validate a publisher's reputation.
 - Metadata is untrusted text; Markdown table delimiters and markup are escaped.
   Do not submit private records, access tokens, or signed URLs.
 
-## Test
+## Validation checklist
 
 ```bash
 python -m unittest discover -s tests -v
