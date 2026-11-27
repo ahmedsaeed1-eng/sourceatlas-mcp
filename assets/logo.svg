@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="SourceAtlas logo">
- <rect width="160" height="160" rx="32" fill="#182437"/>
- <circle cx="80" cy="80" r="56" fill="none" stroke="#4fd1be" stroke-width="4"/>
- <path d="M80 30c-15 20-24 35-24 50s9 30 24 50M80 30c15 20 24 35 24 50s-9 30-24 50M26 80h108M36 53h88M36 107h88" stroke="#4fd1be" stroke-width="2.8" fill="none" opacity=".65"/>
- <rect x="63" y="42" width="47" height="69" rx="8" fill="#fff" stroke="#182437" stroke-width="3"/>
- <path d="M73 59h24M73 70h24M73 81h17" stroke="#182437" stroke-width="4" stroke-linecap="round"/>
- <path d="m74 96 6 6 12-14" fill="none" stroke="#0a937e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 250" role="img" aria-labelledby="title">
+<title id="title">SourceAtlas library catalog</title>
+<rect x="12" y="12" width="216" height="226" rx="12" fill="#254f47"/>
+<rect x="35" y="37" width="170" height="183" rx="5" fill="#d6c3a2" transform="rotate(-7 120 125)"/>
+<rect x="43" y="31" width="164" height="185" rx="5" fill="#fff6e1" stroke="#b8996f" stroke-width="2"/>
+<path d="M55 94H194M55 143H194M55 166H194" stroke="#ac9776" stroke-width="1.5"/>
+<text x="58" y="51" font-family="monospace" font-size="10" fill="#836747">FIELD NOTES / 001</text>
+<text x="58" y="82" font-family="serif" font-weight="bold" font-size="22" fill="#254f47">SourceAtlas</text>
+<text x="58" y="111" font-family="monospace" font-size="9" fill="#836747">PUBLIC REFERENCES</text>
+<path d="M58 124h110M58 133h83M58 155h79M58 178h116M58 187h94" fill="none" stroke="#627a6b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="185" cy="199" r="20" fill="#9d5f38"/>
+<path d="m175 199 7 6 13-14" fill="none" stroke="#fff6e1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
