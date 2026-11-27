@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="SourceAtlas logo">
+ <rect width="160" height="160" rx="32" fill="#182437"/>
+ <circle cx="80" cy="80" r="56" fill="none" stroke="#4fd1be" stroke-width="4"/>
+ <path d="M80 30c-15 20-24 35-24 50s9 30 24 50M80 30c15 20 24 35 24 50s-9 30-24 50M26 80h108M36 53h88M36 107h88" stroke="#4fd1be" stroke-width="2.8" fill="none" opacity=".65"/>
+ <rect x="63" y="42" width="47" height="69" rx="8" fill="#fff" stroke="#182437" stroke-width="3"/>
+ <path d="M73 59h24M73 70h24M73 81h17" stroke="#182437" stroke-width="4" stroke-linecap="round"/>
+ <path d="m74 96 6 6 12-14" fill="none" stroke="#0a937e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
