@@ -109,7 +109,7 @@ estimate credibility or validate a publisher's reputation.
 - No HTTP requests, browser automation, account access, cookies or source downloads.
 - URL normalization is only for grouping identity. It lowercases scheme/host,
   strips default port, fragment, and common tracking parameters; query fields
-  are decoded and re-encoded in existing order. It does not establish that a
+  are decoded and re-encoded in existing order; invalid UTF-8 query escapes are rejected. It does not establish that a
   domain resolves to a public address, and is not a security URL validator.
 - DOI validation checks common DOI syntax only. Neither references nor claims
   are verified. Draft citations are not compliance guarantees for formal styles.
