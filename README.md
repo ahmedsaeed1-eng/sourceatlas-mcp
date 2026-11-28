@@ -2,6 +2,8 @@
 
 # SourceAtlas MCP
 
+<!-- mcp-name: io.github.ahmedsaeed1-eng/sourceatlas-mcp -->
+
 ### The evidence desk
 
 A local research companion for organizing the references already in your hands.
@@ -14,7 +16,7 @@ A local research companion for organizing the references already in your hands.
 | Scope | Caller-provided public-source metadata |
 | Verification | Formatting and metadata only |
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-8a5a32?style=flat)](LICENSE) [![Runtime: offline](https://img.shields.io/badge/Runtime-offline-377466?style=flat)](#provenance-and-boundaries) [![Repository stars](https://img.shields.io/github/stars/ahmedsaeed1-eng/sourceatlas-mcp?style=flat&color=b07a43)](https://github.com/ahmedsaeed1-eng/sourceatlas-mcp/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-8a5a32?style=flat)](LICENSE) [![Runtime: offline](https://img.shields.io/badge/Runtime-offline-377466?style=flat)](#provenance-and-boundaries) [![Repository stars](https://img.shields.io/github/stars/ahmedsaeed1-eng/sourceatlas-mcp?style=flat&color=b07a43)](https://github.com/ahmedsaeed1-eng/sourceatlas-mcp/stargazers) [![CI](https://github.com/ahmedsaeed1-eng/sourceatlas-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ahmedsaeed1-eng/sourceatlas-mcp/actions/workflows/ci.yml)
 
 ---
 
@@ -131,3 +133,15 @@ exercising all five tools. CI is configured for Linux, Windows and macOS.
 
 MIT. See [LICENSE](LICENSE) and [third-party credits](THIRD_PARTY.md).
 This project is independent and does not incorporate Agent Reach source code.
+
+## Distribution and MCP launch
+
+After installation, `sourceatlas-mcp` starts the same stdio MCP server as the module invocation above.
+Once the version is published to PyPI, an MCP client with `uvx` can launch it using:
+
+```sh
+uvx sourceatlas-mcp==0.1.0
+```
+
+This repository contains registry metadata and a manually dispatched packaging workflow.
+Package and MCP registry publication are separate steps; the metadata alone does not publish them.

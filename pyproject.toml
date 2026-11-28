@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,9 +8,17 @@ version = "0.1.0"
 description = "Offline MCP evidence organizer for supplied public-source records"
 readme = "README.md"
 requires-python = ">=3.10"
-license = {file = "LICENSE"}
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = ["mcp>=1.29,<2"]
 keywords = ["mcp", "research", "citations", "metadata"]
+
+[project.scripts]
+sourceatlas-mcp = "sourceatlas_mcp.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/ahmedsaeed1-eng/sourceatlas-mcp"
+Issues = "https://github.com/ahmedsaeed1-eng/sourceatlas-mcp/issues"
 
 [tool.setuptools.packages.find]
 include = ["sourceatlas_mcp*"]

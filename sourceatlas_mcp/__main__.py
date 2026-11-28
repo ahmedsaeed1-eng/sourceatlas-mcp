@@ -28,5 +28,8 @@ def build_evidence_table(records: list[dict]) -> str:
     """Render a Markdown inventory of deduplicated caller-supplied public sources and conflicts."""
     return evidence_table(records)
 
-if __name__ == "__main__":
+def main():
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
