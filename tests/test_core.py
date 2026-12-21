@@ -39,3 +39,12 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(normalize_url("https://example.org/x?q=%C3%A9"), "https://example.org/x?q=%C3%A9")
         with self.assertRaises(ValueError):
             normalize_url("https://example.org/x?q=%FF")
+
+    def test_recency_links_members_without_arbitrary_conflicting_age(self):
+        report = recency([C, A, B, {"title":"Other", "url":"https://example.net"}], "2025-01-01")
+        conflicting, missing = report["items"]
+        self.assertEqual(conflicting["member_indexes"], [0, 1, 2])
+        self.assertEqual(conflicting["recency"], "conflicting")
+        self.assertIsNone(conflicting["age_days"])
+        self.assertEqual(missing["member_indexes"], [3])
+        self.assertEqual(recency([A], "2025-01-01")["items"][0]["age_days"], 366)

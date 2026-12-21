@@ -1,3 +1,4 @@
+import json
 import sys
 import unittest
 from mcp import ClientSession, StdioServerParameters
@@ -21,5 +22,12 @@ class MCPIntegration(unittest.IsolatedAsyncioTestCase):
                     result=await session.call_tool(name,args)
                     self.assertFalse(result.isError,result)
                     self.assertIn(needle,str(result.content))
+                conflicting = {**record, "published": "2024-01-02"}
+                result = await session.call_tool("check_recency", {"records":[record, conflicting], "as_of":"2025-01-01"})
+                self.assertFalse(result.isError, result)
+                item = json.loads(result.content[0].text)["items"][0]
+                self.assertEqual(item["member_indexes"], [0, 1])
+                self.assertEqual(item["recency"], "conflicting")
+                self.assertIsNone(item["age_days"])
                 bad=await session.call_tool("normalize_source",{"record":{"title":"Bad","url":"http://localhost"}})
                 self.assertTrue(bad.isError)
