@@ -133,11 +133,12 @@ def recency(records: list[dict], as_of: str, max_age_days: int=365) -> dict:
     items=[]
     for group in result["groups"]:
         r=group["record"]
-        age=(today-parse_date(r["published"])).days if r["published"] else None
-        status="conflicting" if "published" in group["conflicts"] else "missing" if age is None else "future" if age<0 else "stale" if age>max_age_days else "recent"
+        date_conflict = "published" in group["conflicts"]
+        age=(today-parse_date(r["published"])).days if r["published"] and not date_conflict else None
+        status="conflicting" if date_conflict else "missing" if age is None else "future" if age<0 else "stale" if age>max_age_days else "recent"
         gaps=[key for key in ("publisher","published","summary","claim") if not r[key]]
         if r["kind"]=="unknown": gaps.append("kind")
-        items.append({"title":r["title"],"age_days":age,"recency":status,"missing_metadata":gaps,"metadata_conflicts":list(group["conflicts"])})
+        items.append({"title":r["title"],"member_indexes":group["member_indexes"],"age_days":age,"recency":status,"missing_metadata":gaps,"metadata_conflicts":list(group["conflicts"])})
     return {"as_of":as_of,"max_age_days":max_age_days,"items":items,"note":"Recency and completeness do not establish credibility or prove claims."}
 
 def md(value: str) -> str:

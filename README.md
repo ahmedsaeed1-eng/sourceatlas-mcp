@@ -103,7 +103,9 @@ conflicting values. Input positions are zero-based. A record sharing both a
 DOI and URL can connect groups; conflicting identifiers are explicitly reported.
 
 The reference-date check classifies records as recent, stale, missing, future or
-conflicting. The threshold is inclusive; the default is 365 days. It does not
+conflicting. Each result lists the zero-based input positions in `member_indexes`.
+When publication dates conflict, `age_days` is null rather than using one
+of the dates arbitrarily. The threshold is inclusive; the default is 365 days. It does not
 estimate credibility or validate a publisher's reputation.
 
 ## Provenance and boundaries
